@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://d54e89rn6y55r2c7oex18t3k"]
+
+[ext_resource type="PackedScene" uid="uid://d3xvvggvnxvmmpul3xc3v4lq" path="res://scenes/player.tscn" id="1_b5abc"]
+[ext_resource type="PackedScene" uid="uid://cjyul9uyb4yb7nbe7r2wgm3b" path="res://scenes/platform.tscn" id="2_58sms"]
+
+[node name="Level" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(400, 300)
+enabled = true
+
+[node name="Player" parent="." instance=ExtResource("1_b5abc")]
+
+[node name="Platforms" type="Node2D" parent="."]
+
+[node name="Platform1" parent="Platforms" instance=ExtResource("2_58sms")]
+position = Vector2(400, 550)
+
+[node name="Platform2" parent="Platforms" instance=ExtResource("2_58sms")]
+position = Vector2(150, 450)
+
+[node name="Platform3" parent="Platforms" instance=ExtResource("2_58sms")]
+position = Vector2(650, 450)
+
+[node name="Platform4" parent="Platforms" instance=ExtResource("2_58sms")]
+position = Vector2(400, 350)
+
+[node name="Platform5" parent="Platforms" instance=ExtResource("2_58sms")]
+position = Vector2(100, 250)
+
+[node name="Platform6" parent="Platforms" instance=ExtResource("2_58sms")]
+position = Vector2(700, 250)
